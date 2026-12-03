@@ -1,0 +1,25 @@
+{
+  "title": "Analysis code for a genome-wide high-content imaging CRISPR screen of macrophage-Staphylococcus aureus interactions",
+  "description": "<p>R pipeline for a genome-scale, arrayed CRISPR knockout screen measuring how individual host-gene deletions in macrophages affect intracellular <i>Staphylococcus aureus</i> burden and bacterial two-component-system (TCS) signalling, quantified by high-content fluorescence imaging.</p><p>This deposit covers the analysis pipeline from raw INCarta segmentation output through per-plate z-scores, log2 fold-change with Wilcoxon rank-sum testing and Benjamini-Hochberg correction, and consolidated hit calling across metrics and cell populations. Figure-generating code is not included in this version.</p><p>Accompanies a manuscript in submission; the publication DOI will be added as a related identifier on acceptance.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Barraza, Juan P.",
+      "affiliation": "Department of Pathology, Microbiology, and Immunology, Vanderbilt University Medical Center; Vanderbilt Institute for Infection, Immunology and Inflammation, Vanderbilt University Medical Center",
+      "orcid": "0000-0001-7057-2598"
+    }
+  ],
+  "keywords": [
+    "CRISPR screen",
+    "high-content imaging",
+    "macrophage",
+    "Staphylococcus aureus",
+    "two-component system",
+    "image analysis",
+    "R"
+  ]
+}

@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the accompanying paper."
+title: "Analysis code for a genome-wide high-content imaging CRISPR screen of macrophage-Staphylococcus aureus interactions"
+abstract: >-
+  R pipeline for a genome-scale, arrayed CRISPR knockout screen measuring how
+  individual host-gene deletions in macrophages affect intracellular
+  Staphylococcus aureus burden and bacterial two-component-system signalling,
+  quantified by high-content fluorescence imaging. Covers raw INCarta
+  segmentation output through per-plate z-scores, Wilcoxon/Benjamini-Hochberg
+  statistics, and consolidated hit calling.
+type: software
+license: MIT
+version: 1.0.0
+date-released: "2026-12-04"
+
+authors:
+  - family-names: Barraza
+    given-names: Juan P.
+    email: juan.barraza@vumc.org
+    affiliation: "Department of Pathology, Microbiology, and Immunology, Vanderbilt University Medical Center; Vanderbilt Institute for Infection, Immunology and Inflammation, Vanderbilt University Medical Center"
+    orcid: "https://orcid.org/0000-0001-7057-2598"
+  # Creators are code contributors only (author decision, 2026-12-01).
+  # Keep this list identical to the creators in .zenodo.json: Zenodo reads
+  # .zenodo.json and ignores this file; GitHub's "Cite this repository" reads this one.
+
+keywords:
+  - CRISPR screen
+  - high-content imaging
+  - macrophage
+  - Staphylococcus aureus
+  - two-component system
+  - image analysis
+  - R
+
+# Fill in once the manuscript has a DOI, then cut a new release so the
+# deposit metadata carries it.
+# preferred-citation:
+#   type: article
+#   title: "Macrophage factors that restrict Staphylococcus aureus growth identified through an image-based CRISPR screen"
+#   authors: []   # full manuscript author list, from Submission/Cover Page.md
+#   journal: "Cell"
+#   year: 2026
+#   doi: ""
